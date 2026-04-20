@@ -1,0 +1,135 @@
+{
+  "heading": "GSG4Math_Division Facts",
+  "topics": [
+    {
+      "heading": "Division Facts",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The traveller shows Arina and Jenny this number challenge.<br>Jenny says this means 28 ÷ 4 = 7.<br>Is this statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/20.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["The traveller shows another number challenge.<br>Arina says this means 63 ÷ 9 = 6.<br>Is this statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["The traveller shows Arina and Jenny this number line.<br>The jumps show counting backwards by 16 until reaching 0.<br>How many jumps are needed to reach 0?<br><img width='50%' src='./assests/images/question/22.png'><br>112 ÷ 16 = ______"],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["The traveller opens the puzzle book and shows Arina and Jenny a number line with equal jumps moving backwards.<br>How many steps are needed to reach 0?<br><img width='50%' src='./assests/images/question/23.png'><br>44 ÷ 11 = ______"],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Further along the journey, the traveller shows Arina and Jenny another number line with equal jumps moving backwards.<br>How many steps are needed to reach 0?<br><img width='50%' src='./assests/images/question/24.png'><br>65 ÷ 13 = ______"],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["The traveller shows Arina and Jenny a number line.<br><img width='50%' src='./assests/images/question/25.png'><br>Jenny counts the steps and says the answer is 7.<br>Arina counts the steps and says the answer is 8.<br>Who is correct?"],
+    "options": [
+      { "text": "Jenny" },
+      { "text": "Arina" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["The traveller shows another number line.<br><img width='50%' src='./assests/images/question/26.png'><br>Arina says the answer is 5.<br>Jenny says the answer is 7.<br>Who is correct?"],
+    "options": [
+      { "text": "Jenny" },
+      { "text": "Arina" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["The traveller shows Arina and Jenny this number challenge.<br>Which statement is true?"],
+    "options": [
+      { "text": "18 ÷ 1 = 1" },
+      { "text": "18 ÷ 1 = 18" },
+      { "text": "18 ÷ 1 = 0" },
+      { "text": "1 ÷ 18 = 18" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["At the next stop, the traveller shows another challenge.<br>Which statement is true?"],
+    "options": [
+      { "text": "36 ÷ 1 = 0" },
+      { "text": "36 ÷ 36 = 36" },
+      { "text": "1 ÷ 36 = 36" },
+      { "text": "36 ÷ 36 = 1" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["The traveller shows Arina and Jenny this number challenge.<br><img width='50%' src='./assests/images/question/27.png'><br>Which statement explains this correctly?"],
+    "options": [
+      { "text": "The answer is 10 because nothing is taken away" },
+      { "text": "The answer is 0 because dividing makes numbers smaller" },
+      { "text": "The answer is not possible because you cannot divide into 0 groups" },
+      { "text": "The answer is 1 because the number stays the same" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["At the next stop, the traveller shows another challenge.<br><img width='50%' src='./assests/images/question/28.png'><br>Which statement explains this correctly?"],
+    "options": [
+      { "text": "The answer is not possible because 0 cannot be divided" },
+      { "text": "The answer is 5 because 5 is the divisor" },
+      { "text": "The answer is 1 because any number divided gives 1" },
+      { "text": "The answer is 0 because there is nothing to share" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["The traveller shows Arina and Jenny this puzzle.<br>Fill in the missing numbers.<br> 8 × 7 = 56<br> 56 ÷ 7 = ______"],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["The traveller shows another puzzle.<br>Fill in the missing numbers.<br> 12 × 4 = 48<br> 48 ÷ 12 = ______"],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["The traveller shows Arina and Jenny this multiplication fact<br>Complete the two division sentences using the multiplication fact.<br> 8 × 6 = 48<br> 48 ÷ ______ = 6<br> 48 ÷ 6 = ______"],
+    "input": ["",""],
+    "answer": ["8","8"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["The traveller shows another multiplication fact<br>Complete the two division sentences using the multiplication fact.<br> 4 × 16 = 64<br> 64 ÷ ______ = 16<br> 64 ÷ 16 = ______"],
+    "input": ["",""],
+    "answer": ["4","4"]
+  }
+]
+
+    }
+  ]
+}
